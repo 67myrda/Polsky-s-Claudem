@@ -1,0 +1,260 @@
+{
+  "lessons": [
+    {
+      "day": 1,
+      "title": "Powitania i przedstawianie się",
+      "theme": "zaklady",
+      "emoji": "👋",
+      "type": "new",
+      "dialogue": [
+        { "it": "Dzień dobry! Nazywam się Myrda.", "cz": "Dobrý den! Jmenuji se Myrda." },
+        { "it": "Miło mi. Jestem Monika, jesteśmy z Czech.", "cz": "Těší mě. Jsem Monika, jsme z Čech." },
+        { "it": "Skąd dokładnie?", "cz": "Odkud přesně?" },
+        { "it": "Z Náchodu, blisko granicy z Polską.", "cz": "Z Náchodu, blízko hranice s Polskem." }
+      ],
+      "vocab": [
+        { "it": "nazywam się...", "cz": "jmenuji se..." },
+        { "it": "miło mi", "cz": "těší mě" },
+        { "it": "jestem z...", "cz": "jsem z..." },
+        { "it": "granica", "cz": "hranice" }
+      ],
+      "grammar": {
+        "title": "\"Jestem\" a \"nazywam się\"",
+        "text": "\"Jestem\" (já jsem) popisuje, kdo/odkud jsi (\"Jestem z Czech\"). \"Nazywam się\" (doslova \"nazývám se\") je běžný a zdvořilý způsob představení jménem — používá se častěji než \"jestem + jméno\", podobně jako italské \"mi chiamo\"."
+      },
+      "pronunciation": {
+        "title": "\"rz\" a \"sz\" — polské syčivky",
+        "text": "\"rz\" se čte jako měkké \"ž\" (podobně jako \"ż\"). \"sz\" se čte jako tvrdé \"š\". \"Dzień dobry\" = přibližně \"džeň dobry\", \"proszę\" = \"prošeng\" (nosové ę na konci)."
+      },
+      "variations": [
+        "Nazywam się Myrda, a to jest Monika. (Jmenuji se Myrda, a tohle je Monika.)",
+        "Jesteśmy z Czech, z Náchodu, blisko granicy. (Jsme z Čech, z Náchodu, blízko hranice.)",
+        "⚜PAN⚜Jak się pan nazywa? (Jak se jmenujete? — k muži)",
+        "⚜PANI⚜Jak się pani nazywa? (Jak se jmenujete? — k ženě)"
+      ]
+    },
+    { "day": 2, "title": "Opakování", "theme": "review", "emoji": "🔁", "type": "review" },
+    {
+      "day": 3,
+      "title": "Chcę / Mogę / Jestem — najważniejsze czasowniki",
+      "theme": "zaklady",
+      "emoji": "🔑",
+      "type": "new",
+      "dialogue": [
+        { "it": "Czy mogę prosić o rachunek?", "cz": "Můžu poprosit o účet?" },
+        { "it": "Oczywiście, już przynoszę.", "cz": "Jistě, už nesu." },
+        { "it": "Chciałbym jeszcze kawę na wynos, proszę.", "cz": "Chtěl bych ještě kávu s sebou, prosím." },
+        { "it": "Jasne, już się robi.", "cz": "Jasně, hned to bude." }
+      ],
+      "vocab": [
+        { "it": "chcę", "cz": "chci" },
+        { "it": "mogę", "cz": "můžu" },
+        { "it": "chciałbym / chciałabym", "cz": "chtěl bych / chtěla bych" },
+        { "it": "na wynos", "cz": "s sebou" }
+      ],
+      "grammar": {
+        "title": "\"Chcę\" vs. \"chciałbym\"",
+        "text": "\"Chcę\" (přítomný čas, přímé \"chci\") je v pohodě mezi přáteli, ale v obchodě nebo na úřadě je zdvořilejší podmiňovací způsob: muž řekne \"chciałbym\", žena \"chciałabym\" (chtěl/a bych) — stejný princip jako italské \"vorrei\" místo \"voglio\"."
+      },
+      "pronunciation": {
+        "title": "Nosové \"ę\" a \"ą\"",
+        "text": "\"ę\" na konci slova se často vyslovuje téměř jako obyčejné \"e\" (chcę ≈ \"hce\"), uprostřed slova zní zřetelněji nosově. \"ą\" zní jako nosové \"om/on\" (są ≈ \"som\")."
+      },
+      "variations": [
+        "Chcę kawę, proszę. (Chci kávu, prosím.)",
+        "Czy mogę zapłacić kartą? (Můžu zaplatit kartou?)",
+        "⚜PAN⚜Chciałbym o coś zapytać. (Chtěl bych se na něco zeptat.)",
+        "⚜PANI⚜Chciałabym prosić o pomoc. (Chtěla bych poprosit o pomoc.)"
+      ]
+    },
+    { "day": 4, "title": "Opakování", "theme": "review", "emoji": "🔁", "type": "review" },
+    {
+      "day": 5,
+      "title": "Przepraszam — przeprosiny i uprzejmość",
+      "theme": "zdvorilost",
+      "emoji": "🙏",
+      "type": "new",
+      "dialogue": [
+        { "it": "Przepraszam, czy to miejsce jest wolne?", "cz": "Promiňte, je toto místo volné?" },
+        { "it": "Tak, proszę bardzo.", "cz": "Ano, prosím." },
+        { "it": "Przepraszam za spóźnienie.", "cz": "Omlouvám se za zpoždění." },
+        { "it": "Nic nie szkodzi, nie martw się.", "cz": "To nevadí, nedělej si starosti." }
+      ],
+      "vocab": [
+        { "it": "przepraszam", "cz": "promiňte / omlouvám se" },
+        { "it": "nic nie szkodzi", "cz": "to nevadí" },
+        { "it": "proszę bardzo", "cz": "prosím / není zač" },
+        { "it": "nie martw się", "cz": "nedělej si starosti" }
+      ],
+      "grammar": {
+        "title": "\"Przepraszam\" — univerzální slovo",
+        "text": "\"Przepraszam\" funguje jako \"promiňte\" (upoutání pozornosti, protlačení se) i jako skutečná omluva — kontext rozhoduje, podobně jako italské \"scusa/mi scusi\"."
+      },
+      "pronunciation": {
+        "title": "\"prz\" a měkké \"si/zi\"",
+        "text": "\"prz\" v \"przepraszam\" zní jako tvrdé \"pš\" (ne \"prž\"), vyslovuje se rychle spojené. Změkčené \"si\", \"zi\" (jako v \"proszę\") znějí měkce, podobně jako české \"š/ž\" s jotací."
+      },
+      "variations": [
+        "Przepraszam za kłopot. (Omlouvám se za potíže.)",
+        "Nie ma sprawy! (To je v pohodě! / Žádný problém!)",
+        "⚜PAN⚜Bardzo pana przepraszam. (Moc se omlouvám, pane.)",
+        "⚜PANI⚜Bardzo panią przepraszam. (Moc se omlouvám, paní.)"
+      ]
+    },
+    { "day": 6, "title": "Opakování", "theme": "review", "emoji": "🔁", "type": "review" },
+    {
+      "day": 7,
+      "title": "Shrnutí",
+      "theme": "shrnuti",
+      "emoji": "📝",
+      "isSummary": true,
+      "type": "summary",
+      "summaryOf": [1, 3, 5],
+      "reviewAll": true
+    }
+  ],
+  "phrasebook": {
+    "title": "Základní přežití",
+    "subtitle": "Když nerozumíš, mluví moc rychle, nebo potřebuješ pomoc",
+    "categories": [
+      {
+        "category": "Když nerozumím / potřebuju pomoc",
+        "emoji": "🆘",
+        "phrases": [
+          { "it": "Nie rozumiem.", "cz": "Nerozumím." },
+          { "it": "Czy może pan/pani mówić wolniej?", "cz": "Můžete mluvit pomaleji, prosím? (zdvořile)" },
+          { "it": "Mów wolniej, proszę.", "cz": "Mluv pomaleji, prosím. (tykání)" },
+          { "it": "Czy może pan/pani to powtórzyć?", "cz": "Můžete to zopakovat, prosím?" },
+          { "it": "Mówię tylko trochę po polsku.", "cz": "Mluvím jen trochu polsky." },
+          { "it": "Jak to się mówi po polsku?", "cz": "Jak se to řekne polsky?" },
+          { "it": "Co to znaczy?", "cz": "Co to znamená?" },
+          { "it": "Czy może pan/pani to napisać?", "cz": "Můžete to napsat, prosím?" }
+        ]
+      },
+      {
+        "category": "Zdvořilostní fráze",
+        "emoji": "🙏",
+        "phrases": [
+          { "it": "Dziękuję bardzo.", "cz": "Mnohokrát děkuji." },
+          { "it": "Proszę bardzo.", "cz": "Není zač / Prosím (při podání)." },
+          { "it": "Przepraszam.", "cz": "Promiňte / Omlouvám se." },
+          { "it": "Nie szkodzi.", "cz": "To nevadí." },
+          { "it": "Miłego dnia!", "cz": "Hezký den!" },
+          { "it": "Do zobaczenia.", "cz": "Na shledanou." },
+          { "it": "Wszystkiego dobrego.", "cz": "Vše dobré." }
+        ]
+      },
+      {
+        "category": "Běžné fráze na ulici / na pohraničí",
+        "emoji": "🚶",
+        "phrases": [
+          { "it": "Gdzie jest najbliższy sklep?", "cz": "Kde je nejbližší obchod?" },
+          { "it": "Ile to kosztuje?", "cz": "Kolik to stojí?" },
+          { "it": "Czy mówi pan/pani po czesku albo angielsku?", "cz": "Mluvíte česky nebo anglicky?" },
+          { "it": "Jak dojadę do Kłodzka?", "cz": "Jak se dostanu do Kladska?" },
+          { "it": "Czy jest tu wolne miejsce?", "cz": "Je tu volné místo?" },
+          { "it": "Gdzie jest toaleta?", "cz": "Kde je toaleta?" }
+        ]
+      },
+      {
+        "category": "V obchodě / restauraci",
+        "emoji": "🛒",
+        "phrases": [
+          { "it": "Poproszę...", "cz": "Prosím (při objednávce)..." },
+          { "it": "Czy mogę zapłacić kartą?", "cz": "Můžu zaplatit kartou?" },
+          { "it": "Na miejscu czy na wynos?", "cz": "Tady, nebo s sebou? (dotaz obsluhy)" },
+          { "it": "Poproszę rachunek.", "cz": "Účet prosím." },
+          { "it": "Smacznego!", "cz": "Dobrou chuť!" },
+          { "it": "Czy to jest świeże?", "cz": "Je to čerstvé?" }
+        ]
+      }
+    ]
+  },
+  "customs": {
+    "title": "Polské a dolnoslezské zvyklosti",
+    "subtitle": "Co se hodí vědět, než vyrazíte přes hranici",
+    "categories": [
+      {
+        "category": "Pan / Pani — kdy vykat",
+        "emoji": "🎩",
+        "notes": [
+          "Polština nepoužívá jednoduché \"vy\" jako čeština — místo toho se vyká přes 3. osobu: \"pan\" (k muži) nebo \"pani\" (k ženě), např. \"Co pan/pani na to?\" místo \"co vy na to?\".",
+          "Formálnost v Polsku bývá o něco výraznější než v Česku — vykání se drží déle, i mezi kolegy, dokud jedna strana výslovně nenabídne tykání (\"możemy sobie mówić po imieniu\").",
+          "Kombinace \"pan/pani + křestní jméno\" (např. \"pani Moniko\") je zdvořilá a přátelská zároveň — funguje jako mezistupeň mezi plným vykáním a tykáním, běžná i u mladších lidí.",
+          "V obchodech, na úřadech i v restauracích je vykání výchozí stav — spontánní tykání cizímu člověku působí neslušně, i když je řečník mladý."
+        ]
+      },
+      {
+        "category": "Oslovování žen",
+        "emoji": "👩",
+        "notes": [
+          "\"Pani\" je dnes univerzální zdvořilé oslovení ženy, bez ohledu na věk či rodinný stav — starší \"panna/panienka\" (slečna) se dnes používá jen zřídka a některé ženy ho vnímají jako nevhodné.",
+          "V obchodě prodavačka běžně osloví zákaznici \"pani\" i \"proszę pani\" — to není zvláštní formálnost, je to prostě zdvořilý standard.",
+          "Přídavná jména a slovesa v minulém čase mění tvar podle rodu mluvčího — žena řekne \"chciałabym\", muž \"chciałbym\" (viz gramatika ve lekci 3)."
+        ]
+      },
+      {
+        "category": "Dolní Slezsko — naše pohraničí",
+        "emoji": "🗺️",
+        "notes": [
+          "Dolní Slezsko (Dolny Śląsk) sousedí s českým Královéhradeckým a Libereckým krajem — oblast kolem Kladska (Kłodzko), Valbřichu (Wałbrzych) a Jelení Hory (Jelenia Góra) je pro nás nejbližší.",
+          "Přeshraniční spolupráce funguje přes euroregiony (např. Euroregion Glacensis, Euroregion Nysa) — v pohraničních městech běžně narazíš na dvojjazyčné cedule nebo alespoň česky mluvící personál.",
+          "Měna je złoty (PLN), ne euro — u drobných nákupů se vyplatí mít při ruce hotovost nebo ověřit, zda místo bere platební kartu.",
+          "Region má silnou hornickou a lázeňskou historii (Wałbrzych, Kudowa-Zdrój na české straně) — hodí se to vědět jako kontext k malé konverzaci."
+        ]
+      },
+      {
+        "category": "Rozdíly v běžném životě",
+        "emoji": "🛍️",
+        "notes": [
+          "V Polsku je zavedeno omezení nedělního prodeje (většina obchodních řetězců má v neděli zavřeno) — než vyrazíš na nákup přes hranici, ověř si aktuální stav, pravidla se v čase měnila.",
+          "\"Dzień dobry\" se říká i při vstupu do malého obchodu nebo čekárny — je to zdvořilostní standard, ne jen pozdrav známým.",
+          "Spropitné (napiwek) v restauraci není povinné, ale zaokrouhlení nebo 10 % při spokojenosti je běžné, podobně jako v Česku."
+        ]
+      }
+    ]
+  },
+  "verbs": {
+    "title": "Slovesa v přítomném čase",
+    "subtitle": "6 nejdůležitějších sloves, která potkáš v každé druhé větě",
+    "persons": ["ja", "ty", "on / ona", "my", "wy", "oni / one"],
+    "list": [
+      {
+        "infinitive": "być",
+        "meaning": "být",
+        "forms": ["jestem", "jesteś", "jest", "jesteśmy", "jesteście", "są"],
+        "example": { "it": "Jesteśmy z Czech.", "cz": "Jsme z Čech." }
+      },
+      {
+        "infinitive": "mieć",
+        "meaning": "mít",
+        "forms": ["mam", "masz", "ma", "mamy", "macie", "mają"],
+        "example": { "it": "Mamy pytanie.", "cz": "Máme otázku." }
+      },
+      {
+        "infinitive": "chcieć",
+        "meaning": "chtít",
+        "forms": ["chcę", "chcesz", "chce", "chcemy", "chcecie", "chcą"],
+        "example": { "it": "Chcemy kawę, proszę.", "cz": "Chceme kávu, prosím." }
+      },
+      {
+        "infinitive": "móc",
+        "meaning": "moct / smět",
+        "forms": ["mogę", "możesz", "może", "możemy", "możecie", "mogą"],
+        "example": { "it": "Czy mogę zapytać?", "cz": "Můžu se zeptat?" }
+      },
+      {
+        "infinitive": "iść",
+        "meaning": "jít",
+        "forms": ["idę", "idziesz", "idzie", "idziemy", "idziecie", "idą"],
+        "example": { "it": "Idziemy na targ.", "cz": "Jdeme na trh." }
+      },
+      {
+        "infinitive": "robić",
+        "meaning": "dělat",
+        "forms": ["robię", "robisz", "robi", "robimy", "robicie", "robią"],
+        "example": { "it": "Co pan robi?", "cz": "Co děláte? (k muži)" }
+      }
+    ]
+  }
+}
