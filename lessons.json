@@ -256,5 +256,180 @@
         "example": { "it": "Co pan robi?", "cz": "Co děláte? (k muži)" }
       }
     ]
+  },
+  "pronouns": {
+    "intro": "Tady najdeš malá slovíčka, která se hodí pořád: zájmena (já, můj, tenhle, kdo…) a předložky (v, do, s, pro…). Je to celé pohromadě a pořád k dispozici — ať jsi u kterékoli lekce, nemusíš nic hledat ve Slovníku. Klepni nahoře na štítek a skočíš rovnou, kam potřebuješ. ▶ u každého řádku ti to přečte.",
+    "listChip": "Já, ty, on",
+    "listTitle": "Osobní zájmena (já, ty, on…)",
+    "list": [
+      { "it": "ja", "cz": "já" },
+      { "it": "ty", "cz": "ty" },
+      { "it": "on", "cz": "on" },
+      { "it": "ona", "cz": "ona" },
+      { "it": "ono", "cz": "ono" },
+      { "it": "my", "cz": "my" },
+      { "it": "wy", "cz": "vy (víc lidí)" },
+      { "it": "oni", "cz": "oni (skupina, kde je aspoň jeden muž)" },
+      { "it": "one", "cz": "ony (jen ženy, věci, zvířata)" }
+    ],
+    "note": "Tip: stejně jako česky se „ja“ a „ty“ většinou vynechává — sloveso prozradí, kdo mluví. Říkáš „Jestem z Czech“, ne „Ja jestem…“. Zájmeno přidáš jen pro důraz nebo kontrast: „Ja piję kawę, a ty?“ (Já piju kávu, a ty?) Pozor na pády: zájmena i podstatná jména se v polštině ohýbají jako česky — tady vidíš jen základní tvary (1. pád).",
+    "sections": [
+      {
+        "id": "vykani",
+        "chip": "Pan / Pani",
+        "title": "Vykání: pan, pani, państwo",
+        "intro": "Polské vykání je zvláštní: oslovuješ člověka slovem „pan“ (muž) nebo „pani“ (žena) a sloveso dáš do 3. osoby jednotného čísla — jako bys mluvil/a o něm. Přesně to poznáš z variací se značkou Pan / Pani.",
+        "items": [
+          { "it": "pan", "cz": "Vy (k muži)", "ex": { "it": "Czy pan mówi po angielsku?", "cz": "Mluvíte anglicky? (k muži)" } },
+          { "it": "pani", "cz": "Vy (k ženě)", "ex": { "it": "Czy pani jest z Polski?", "cz": "Jste z Polska? (k ženě)" } },
+          { "it": "państwo", "cz": "Vy (k více lidem, k páru)", "ex": { "it": "Czy państwo są z Wrocławia?", "cz": "Jste z Vratislavi? (k více lidem)" } },
+          { "it": "przepraszam pana", "cz": "promiňte, pane", "ex": { "it": "Przepraszam pana, gdzie jest dworzec?", "cz": "Promiňte, pane, kde je nádraží?" } },
+          { "it": "przepraszam panią", "cz": "promiňte, paní", "ex": { "it": "Przepraszam panią, która jest godzina?", "cz": "Promiňte, paní, kolik je hodin?" } }
+        ],
+        "note": "Přivlastnění při vykání jde přes „pana / pani“: „pana telefon“ (Váš telefon, k muži), „pani torba“ (Vaše taška, k ženě). Mezi kamarády a s dětmi se tyká („ty“)."
+      },
+      {
+        "id": "privlastnovaci",
+        "chip": "Můj, tvůj",
+        "title": "Přivlastňovací (můj, tvůj, jeho…)",
+        "intro": "Stojí před podstatným jménem a shoduje se s ním v rodě a čísle: „mój dom“ (m), „moja walizka“ (ž), „moje miasto“ (s). Podobné jako česky: mój = můj, twój = tvůj, swój = svůj.",
+        "items": [
+          { "it": "mój / moja / moje", "cz": "můj / moje / moje", "ex": { "it": "Gdzie jest moja walizka?", "cz": "Kde je můj kufr?" } },
+          { "it": "twój / twoja / twoje", "cz": "tvůj / tvoje / tvoje", "ex": { "it": "Czy to jest twój telefon?", "cz": "Je tohle tvůj telefon?" } },
+          { "it": "jego / jej", "cz": "jeho / její (nemění se)", "ex": { "it": "To jest jego samochód, a to jej torba.", "cz": "Tohle je jeho auto a tohle její taška." } },
+          { "it": "nasz / nasza / nasze", "cz": "náš / naše / naše", "ex": { "it": "Nasz pokój jest na drugim piętrze.", "cz": "Náš pokoj je ve druhém patře." } },
+          { "it": "wasz / wasza / wasze", "cz": "váš / vaše (víc lidí)", "ex": { "it": "Wasz stolik jest gotowy.", "cz": "Váš stůl je připravený." } },
+          { "it": "ich", "cz": "jejich (nemění se)", "ex": { "it": "To jest ich dom.", "cz": "To je jejich dům." } }
+        ],
+        "note": "Tady jsou tvary v 1. pádě (základní). V dalších pádech se mění koncovka (mojego, mojej, moim…) — přijde s lekcemi. „Jego“, „jej“ a „ich“ se nemění nikdy."
+      },
+      {
+        "id": "ukazovaci",
+        "chip": "Tenhle, ten",
+        "title": "Ukazovací (tenhle, tamten…)",
+        "intro": "„Ten / ta / to“ = tenhle. „Tamten / tamta / tamto“ = tamten, o kousek dál. Polština nemá členy (a, the), takže „ten“ říkáš jen tehdy, když opravdu ukazuješ.",
+        "items": [
+          { "it": "ten / ta / to", "cz": "tenhle / tahle / tohle", "ex": { "it": "Ile kosztuje ta bluzka?", "cz": "Kolik stojí tahle halenka?" } },
+          { "it": "ci / te", "cz": "tihle (muži) / tyhle (ostatní)", "ex": { "it": "Te buty są wygodne.", "cz": "Tyhle boty jsou pohodlné." } },
+          { "it": "tamten / tamta / tamto", "cz": "tamten / tamta / tamto", "ex": { "it": "Czy tamto miejsce jest wolne?", "cz": "Je tamto místo volné?" } },
+          { "it": "to", "cz": "tohle (když nevíš, co to je)", "ex": { "it": "Co to jest?", "cz": "Co je to?" } }
+        ],
+        "note": "Samotné „to“ (bez podstatného jména) se nemění: „To jest kawa.“ (To je káva.) „To jest moja siostra.“ (To je moje sestra.)"
+      },
+      {
+        "id": "tazaci",
+        "chip": "Kdo, co, kde",
+        "title": "Tázací slova (kdo, co, kde, kdy…)",
+        "intro": "Otázku na ano/ne začneš slovem „czy“ (nebo jen zvedneš hlas). Ostatní tázací slova jsou většinou podobná češtině.",
+        "items": [
+          { "it": "kto", "cz": "kdo", "ex": { "it": "Kto to jest?", "cz": "Kdo je to?" } },
+          { "it": "co", "cz": "co", "ex": { "it": "Co robisz?", "cz": "Co děláš?" } },
+          { "it": "gdzie", "cz": "kde", "ex": { "it": "Gdzie jest dworzec?", "cz": "Kde je nádraží?" } },
+          { "it": "kiedy", "cz": "kdy", "ex": { "it": "Kiedy odjeżdża pociąg?", "cz": "Kdy odjíždí vlak?" } },
+          { "it": "jak", "cz": "jak", "ex": { "it": "Jak się nazywasz?", "cz": "Jak se jmenuješ?" } },
+          { "it": "ile", "cz": "kolik", "ex": { "it": "Ile to kosztuje?", "cz": "Kolik to stojí?" } },
+          { "it": "dlaczego", "cz": "proč", "ex": { "it": "Dlaczego nie?", "cz": "Proč ne?" } },
+          { "it": "który / która / które", "cz": "který (z několika)", "ex": { "it": "Który stolik jest wolny?", "cz": "Který stůl je volný?" } },
+          { "it": "jaki / jaka / jakie", "cz": "jaký / jaká / jaké", "ex": { "it": "Jaka jest pogoda?", "cz": "Jaké je počasí?" } },
+          { "it": "skąd", "cz": "odkud", "ex": { "it": "Skąd pan jest?", "cz": "Odkud jste? (k muži)" } },
+          { "it": "dokąd", "cz": "kam", "ex": { "it": "Dokąd jedziesz?", "cz": "Kam jedeš?" } },
+          { "it": "z kim", "cz": "s kým", "ex": { "it": "Z kim rozmawiasz?", "cz": "S kým mluvíš?" } },
+          { "it": "czy", "cz": "otázka ano/ne", "ex": { "it": "Czy mogę zapłacić kartą?", "cz": "Můžu zaplatit kartou?" } }
+        ],
+        "note": "„Czy“ jen otevírá otázku na ano/ne a nepřekládá se: „Czy mogę…?“ = Můžu…? V rychlé mluvě ho klidně vynecháš a jen zvedneš hlas. Kde / odkud / kam jsou tři různá slova: gdzie, skąd, dokąd."
+      },
+      {
+        "id": "popredlozce",
+        "chip": "Se mnou, pro tebe",
+        "title": "Zájmena po předložce (pro mě, se mnou…)",
+        "intro": "Předložka určuje pád, takže se zájmeno mění: ja → mnie / mną, ty → ciebie / tobą. Číslování pádů je stejné jako česky. U 3. osoby se po předložce přidává „n-“: dla niego, z nim, dla niej, z nią.",
+        "items": [
+          { "it": "dla mnie", "cz": "pro mě (dla + 2. pád)", "ex": { "it": "Kawa dla mnie, proszę.", "cz": "Kávu pro mě, prosím." } },
+          { "it": "dla ciebie", "cz": "pro tebe", "ex": { "it": "To jest dla ciebie.", "cz": "To je pro tebe." } },
+          { "it": "ze mną", "cz": "se mnou (z + 7. pád)", "ex": { "it": "Idziesz ze mną do kina?", "cz": "Půjdeš se mnou do kina?" } },
+          { "it": "z tobą", "cz": "s tebou", "ex": { "it": "Lubię z tobą rozmawiać.", "cz": "Baví mě s tebou mluvit." } },
+          { "it": "z nim / z nią", "cz": "s ním / s ní", "ex": { "it": "Jadę z nią do Wrocławia.", "cz": "Jedu s ní do Vratislavi." } },
+          { "it": "z nami / z wami", "cz": "s námi / s vámi", "ex": { "it": "Jedziecie z nami?", "cz": "Jedete s námi?" } },
+          { "it": "do mnie", "cz": "ke mně (do + 2. pád)", "ex": { "it": "Przyjdź do mnie jutro.", "cz": "Přijď zítra ke mně." } }
+        ],
+        "note": "„Ze“ místo „z“ se dává před některými hláskami, aby se to dalo vyslovit: „ze mną“, „ze wszystkimi“. Prostě si zapamatuj „ze mną“ jako jedno slovo."
+      },
+      {
+        "id": "mala",
+        "chip": "się, mi, ci…",
+        "title": "Malá zájmena: się, mi, ci… (krátké tvary)",
+        "intro": "Některá už znáš z lekcí: „się“ v „nazywam się“ (jmenuji se) a „mi“ v „miło mi“ (těší mě). Ostatní jsou stejné krátké tvary 3. pádu (mně, tobě, jemu…) — třeba v „podoba mi się“ (líbí se mi). Zatím stačí, když je poznáš.",
+        "items": [
+          { "it": "się", "cz": "se, si (zvratné)", "ex": { "it": "Nazywam się Myrda.", "cz": "Jmenuji se Myrda." } },
+          { "it": "mi", "cz": "mi, mně", "ex": { "it": "Podoba mi się to miasto.", "cz": "To město se mi líbí." } },
+          { "it": "ci", "cz": "ti, tobě", "ex": { "it": "Czy ci smakuje?", "cz": "Chutná ti to?" } },
+          { "it": "mu", "cz": "jemu", "ex": { "it": "Smakuje mu kawa.", "cz": "Káva mu chutná." } },
+          { "it": "jej", "cz": "jí", "ex": { "it": "Jej się to podoba.", "cz": "To se jí líbí." } },
+          { "it": "nam", "cz": "nám", "ex": { "it": "Tutaj nam się podoba.", "cz": "Tady se nám líbí." } },
+          { "it": "wam", "cz": "vám", "ex": { "it": "Czy wam smakuje?", "cz": "Chutná vám to?" } },
+          { "it": "im", "cz": "jim", "ex": { "it": "Bardzo im się tu podoba.", "cz": "Moc se jim tu líbí." } }
+        ],
+        "note": "S důrazem se používají delší tvary: „mnie, tobie, jemu“ — „Mnie się podoba, a tobie?“ (Mně se líbí, a tobě?)"
+      },
+      {
+        "id": "predlozky",
+        "chip": "Předložky",
+        "title": "Předložky: ty nejdůležitější",
+        "intro": "Každá polská předložka chce určitý pád — a čísla pádů jsou stejná jako česky (2. koho/čeho, 4. koho/co, 6. o kom/o čem, 7. s kým/s čím). Tvary podstatných jmen (Polsce, dworcu…) jsou v příkladech schválně vidět: všímej si, jak se koncovka mění.",
+        "items": [
+          { "it": "w", "cz": "v (+ 6. pád: kde)", "ex": { "it": "Jesteśmy w Polsce.", "cz": "Jsme v Polsku." } },
+          { "it": "w (den)", "cz": "v (den v týdnu, + 4. pád)", "ex": { "it": "W poniedziałek jadę do Wrocławia.", "cz": "V pondělí jedu do Vratislavi." } },
+          { "it": "na", "cz": "na (+ 6. pád: kde)", "ex": { "it": "Jestem na dworcu.", "cz": "Jsem na nádraží." } },
+          { "it": "na (kam)", "cz": "na (+ 4. pád: kam)", "ex": { "it": "Idę na dworzec.", "cz": "Jdu na nádraží." } },
+          { "it": "do", "cz": "do, k (+ 2. pád)", "ex": { "it": "Jadę do Polski.", "cz": "Jedu do Polska." } },
+          { "it": "z", "cz": "z (+ 2. pád)", "ex": { "it": "Jesteśmy z Czech.", "cz": "Jsme z Čech." } },
+          { "it": "z (s někým)", "cz": "s (+ 7. pád)", "ex": { "it": "Poproszę kawę z mlekiem.", "cz": "Poprosím kávu s mlékem." } },
+          { "it": "od", "cz": "od (+ 2. pád)", "ex": { "it": "Od poniedziałku do piątku.", "cz": "Od pondělí do pátku." } },
+          { "it": "u", "cz": "u (+ 2. pád)", "ex": { "it": "Jestem u lekarza.", "cz": "Jsem u lékaře." } },
+          { "it": "dla", "cz": "pro (+ 2. pád)", "ex": { "it": "Stolik dla dwóch osób, proszę.", "cz": "Stůl pro dvě osoby, prosím." } },
+          { "it": "bez", "cz": "bez (+ 2. pád)", "ex": { "it": "Kawa bez cukru, proszę.", "cz": "Káva bez cukru, prosím." } },
+          { "it": "przez", "cz": "přes, skrz (+ 4. pád)", "ex": { "it": "Idziemy przez park.", "cz": "Jdeme přes park." } },
+          { "it": "po", "cz": "po (+ 6. pád)", "ex": { "it": "Po obiedzie idziemy na spacer.", "cz": "Po obědě jdeme na procházku." } },
+          { "it": "o", "cz": "o (téma, + 6. pád)", "ex": { "it": "Rozmawiamy o pogodzie.", "cz": "Mluvíme o počasí." } },
+          { "it": "o (hodina)", "cz": "v (kolik hodin, + 6. pád)", "ex": { "it": "Pociąg odjeżdża o ósmej.", "cz": "Vlak odjíždí v osm." } },
+          { "it": "za", "cz": "za (čas, + 4. pád)", "ex": { "it": "Autobus odjeżdża za pięć minut.", "cz": "Autobus odjíždí za pět minut." } }
+        ],
+        "note": "Nejzrádnější dvojice je „w“ a „na“: kde? → 6. pád (jestem na dworcu), kam? → 4. pád (idę na dworzec). Podobně jako česky: v Polsku, do Polska."
+      },
+      {
+        "id": "misto",
+        "chip": "Kde a kdy",
+        "title": "Kde přesně? A kdy?",
+        "intro": "Předložky místa a času. Po „przed, za, nad, pod, między“ následuje 7. pád (kde?), po „blisko, obok, podczas“ 2. pád.",
+        "items": [
+          { "it": "blisko", "cz": "blízko (+ 2. pád)", "ex": { "it": "Hotel jest blisko dworca.", "cz": "Hotel je blízko nádraží." } },
+          { "it": "daleko od", "cz": "daleko od (+ 2. pád)", "ex": { "it": "To jest daleko od centrum.", "cz": "To je daleko od centra." } },
+          { "it": "obok", "cz": "vedle (+ 2. pád)", "ex": { "it": "Bar jest obok apteki.", "cz": "Bar je vedle lékárny." } },
+          { "it": "przed", "cz": "před (+ 7. pád)", "ex": { "it": "Czekam przed dworcem.", "cz": "Čekám před nádražím." } },
+          { "it": "za", "cz": "za (místo, + 7. pád)", "ex": { "it": "Kawiarnia jest za kościołem.", "cz": "Kavárna je za kostelem." } },
+          { "it": "nad", "cz": "nad (+ 7. pád)", "ex": { "it": "Lampa jest nad stołem.", "cz": "Lampa je nad stolem." } },
+          { "it": "pod", "cz": "pod (+ 7. pád)", "ex": { "it": "Kot jest pod stołem.", "cz": "Kočka je pod stolem." } },
+          { "it": "między", "cz": "mezi (+ 7. pád)", "ex": { "it": "Hotel jest między dworcem a parkiem.", "cz": "Hotel je mezi nádražím a parkem." } },
+          { "it": "przed (čas)", "cz": "před (+ 7. pád)", "ex": { "it": "Przed śniadaniem piję kawę.", "cz": "Před snídaní piju kávu." } },
+          { "it": "po (čas)", "cz": "po (+ 6. pád)", "ex": { "it": "Po pracy idę na spacer.", "cz": "Po práci jdu na procházku." } },
+          { "it": "podczas", "cz": "během (+ 2. pád)", "ex": { "it": "Podczas wakacji jesteśmy nad morzem.", "cz": "Během prázdnin jsme u moře." } }
+        ],
+        "note": "Většina se dá odvodit z češtiny: před = przed, za = za, nad = nad, pod = pod, mezi = między. Hlavně si všímej koncovek za nimi."
+      }
+    ]
+  },
+  "help": {
+    "categories": {
+      "Jak appka funguje": "Nahoře jsou dny — každý je buď nová lekce (dialog, slovíčka, gramatika, výslovnost, variace), den opakování, nebo shrnutí celého bloku. Klepneš na den, projdeš si obsah a dole potvrdíš „✓ Mám hotovo“. Hotový den se v liště zabarví a dostane fajfku ✓. Když appku otevřeš, sama tě vrátí na první den, který tě ještě čeká.",
+      "Co najdeš v postranním panelu (☰)": "🧺 Slovník — všechna slovíčka z lekcí, s hledáním. 🔤 Zájmena a předložky — přehled těch nejdůležitějších s příklady a pády, pořád po ruce. 📐 Gramatika a 🔊 Výslovnost — poznámky ze všech lekcí pohromadě. 🔁 Slovesa — časování nejčastějších sloves. 🆘 Fráze — přežití na cestách. 🇵🇱 Zvyklosti — co se hodí vědět o Polsku a pohraničí.",
+      "Co je Opakování": "Po nové lekci přijde den Opakování. Appka ti ukáže české slovo nebo větu, ty si zkus vzpomenout, jak to je polsky, pak klepneš na „Ukázat“ a řekneš appce, jestli sis vzpomněl/a. Když ano, kartička se vrátí až za pár dní (3, 7, 14, později 30). Když ne, je hned k dispozici v dalším kole. Do opakování se dostanou slovíčka z lekcí, které máš označené jako hotové, a všechny fráze z Frázovníku — ty se hodí od prvního dne.",
+      "Když v opakování nic nečeká": "Appka doplní i kartičky, které zrovna nejsou na řadě, ale jdou ti nejhůř — takže máš co procvičovat, i když jsi opakování zrovna dělal/a.",
+      "Vracení se ke starším lekcím": "Klidně se kdykoli vrať na starší den. Když tam znovu klepneš na „✓ Hotovo“, slovíčka té lekce se vrátí do opakování úplně od začátku, jako by byla nová. Pod tlačítkem je i malý odkaz, kterým označení „hotovo“ zrušíš.",
+      "Velké opakování u shrnutí": "Den 📝 (7) shrnuje blok tří lekcí. Tlačítko „Spustit velké opakování“ vezme všechna slovíčka z těch tří lekcí najednou — bez ohledu na to, kdy mají „přijít na řadu“. Je to spíš mezitímní zhodnocení než zkouška. Počítají se jen lekce, které máš označené jako hotové.",
+      "K čemu je bonus po Mám hotovo": "Po každém „✓ Mám hotovo“ vyskočí jako malé překvapení jedna zajímavost o Polsku. Je to jen bonus navíc — všechny si můžeš kdykoli volně projít v záložce Zvyklosti.",
+      "Co znamená značka Pan / Pani": "Věty se značkou „Pan · zdvořile“ a „Pani · zdvořile“ jsou vykání: Pan když mluvíš k muži, Pani když mluvíš k ženě. Hodí se u cizích dospělých, na úřadě nebo v obchodě. Mezi kamarády se tyká.",
+      "Proč appka chce povolení zvuku": "Telefony (hlavně iPhone) nedovolí přehrát zvuk, dokud se appky sám/sama nedotkneš. Proto to žluté tlačítko nahoře — klepneš na něj jednou a appka si zvuk „odemkne“. Pak už tlačítko zmizí.",
+      "Kde appka ukládá tvůj postup": "Postup, opakování i odemčení zvuku appka drží jen v tomhle prohlížeči na tomhle zařízení — nikde jinde. Na jiném zařízení (nebo po vymazání dat prohlížeče) začneš od začátku."
+    }
   }
 }
